@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Territory Runner",
+    "slug": "territory-runner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.example.territoryrunner"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
